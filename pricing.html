@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hacker Rank - Online Coding Practice</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="Products.html" class="logo">
+          <img src="img/logo.PNG" alt="Hacker Rank Logo" />
+        </a>
+
+        <div class="menu" id="navmenu">
+          <ul class="nav-links">
+            <li><a href="Products.html">Products</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="pricing.html" class="active">Pricing</a></li>
+            <li><a href="#">Human Data</a></li>
+          </ul>
+        </div>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="nav-btn">
+          <div class="nav-buttons">
+            <a href="#" class="btn login">Log In</a>
+            <a href="#" class="btn request-demo">Request Demo</a>
+            <a href="#" class="btn create-free-account">Create a free account</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+
+    <main>
+        <section class="pricing-hero">
+            <div class="container">
+                <h1>Choose a plan that works for you</h1>
+                <p>From interns to senior engineers across every tech role, HackerRank can help you reduce time to hire by 50% or more and hire with confidence. Get started today!</p>
+                
+                <div class="pricing-toggle-switch">
+                    <span class="discount-badge">2 months free</span>
+                    <div class="toggle-container">
+                        <button class="toggle-btn active" data-plan="monthly">Monthly</button>
+                        <button class="toggle-btn" data-plan="annual">Annual</button>
+                    </div>
+                    <p class="annual-note">Hiring needs vary by month? Choose an annual plan and use attempts when you need them.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing-table-section">
+            <div class="container">
+                <div class="pricing-cards-grid">
+
+                    <div class="pricing-card starter">
+                        <h2>Starter</h2>
+                        <p class="plan-description">The basics to start hiring:</p>
+                        <div class="price-block">
+                            <span class="price-monthly active">$165</span><span class="price-annual hidden">$1,990</span>
+                            <span class="billing-cycle">/mo</span>
+                            <p class="billing-note annual-note-card hidden">billed annually</p>
+                        </div>
+                        
+                        <ul class="features-list">
+                            <li>1 user</li>
+                            <li>Access to Screen + Interview</li>
+                            <li>Advanced plagiarism detection</li>
+                            <li>Leaked question protection</li>
+                            <li>Multi-file project questions</li>
+                            <li>2000+ questions</li>
+                        </ul>
+                        <div class="attempts-info">
+                            <strong>120 attempts per year</strong>
+                            <p>($20 per additional attempt)</p>
+                        </div>
+                        <a href="#" class="btn buy-now-btn primary">Buy Now</a>
+                    </div>
+
+                    <div class="pricing-card pro">
+                        <span class="most-popular">Most Popular</span>
+                        <h2>Pro</h2>
+                        <p class="plan-description">Everything in Starter plus:</p>
+                        <div class="price-block">
+                            <span class="price-monthly active">$375</span><span class="price-annual hidden">$4,490</span>
+                            <span class="billing-cycle">/mo</span>
+                            <p class="billing-note annual-note-card hidden">billed annually</p>
+                        </div>
+                        
+                        <ul class="features-list">
+                            <li>Unlimited users</li>
+                            <li><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> Advanced AI features</li>
+                            <li>AI-Assisted IDE</li>
+                            <li>AI Proctoring & Identity Verification</li>
+                            <li>Integrations: ATS (Greenhouse, Lever, Ashby), Calendar (Google & Outlook)</li>
+                            <li>4000+ questions</li>
+                        </ul>
+                        <div class="attempts-info">
+                            <strong>300 attempts per year</strong>
+                            <p>($20 per additional attempt)</p>
+                            <p class="small-print">(Ability to pre-purchase additional attempts at checkout, annual plan only)</p>
+                        </div>
+                        <a href="#" class="btn buy-now-btn secondary">Buy Now</a>
+                    </div>
+
+                    <div class="pricing-card enterprise">
+                        <h2>Enterprise</h2>
+                        <p class="plan-description">For large organizations with custom needs:</p>
+                        <div class="price-block">
+                            <span class="price-custom">Custom Pricing</span>
+                        </div>
+                        
+                        <ul class="features-list">
+                            <li>Custom users and attempts</li>
+                            <li>Certified assessments</li>
+                            <li>40+ integrations (including Workday, Oracle, and Eightfold)</li>
+                            <li>Full library of 7500+ questions</li>
+                            <li>Advanced user roles and permissions</li>
+                            <li>Test up to 100k candidates at once</li>
+                            <li>Designated account manager</li>
+                            <li>Access to Professional Services & SSO</li>
+                        </ul>
+                        <div class="attempts-info">
+                            <strong>Flexible & Scalable</strong>
+                        </div>
+                        <a href="#" class="btn contact-us-btn">Contact Us</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2>Frequently asked questions</h2>
+                <ul class="faq-list">
+                    <li>What are attempts?</li>
+                    <li>What questions are included?</li>
+                    <li>What is Screen?</li>
+                    <li>What are Interviews?</li>
+                    <li>What are real-world questions?</li>
+                    <li>What training and support are available?</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col Products">
+          <h3>Products</h3>
+          <ul>
+            <li><a href="#">Screen</a></li>
+            <li><a href="#">Interview</a></li>
+            <li><a href="#">Engage</a></li>
+            <li><a href="#">SkillUp</a></li>
+            <li><a href="#">Certified assesments</a></li>
+            <li><a href="#">Plagirism detection</a></li>
+            <li><a href="#">Real-world connections</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col Solutions">
+          <h3>Solutions</h3>
+          <ul>
+            <li><a href="#">Set up your skills strategy</a></li>
+            <li><a href="#">Showcase your tech brand</a></li>
+            <li><a href="#">Opitmize your hiring process</a></li>
+            <li><a href="#">Mobilize your internal talent</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col Resources">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Customer Stories</a></li>
+            <li><a href="#">Roles directory</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">What's new</a></li>
+            <li><a href="#">Writing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col About-us">
+          <h3>About us</h3>
+          <ul>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">Trust</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col Get-started">
+          <h3>Get started</h3>
+          <ul>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Free trial</a></li>
+            <li><a href="#">Request a demo</a></li>
+            <li><a href="#">Product Support</a></li>
+            <li><a href="#">For developers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col social">
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-logo-and-copyright">
+            <img src="img/logo.PNG" alt="Hacker Rank Logo" class="footer-logo" />
+            <p class="footer-bottom">© HackerRank 2025 All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Existing scripts for Typing Effect and Mobile Menu Toggle...
+      
+      // --- Simple script for mobile menu toggle (Existing Code)
+      document.querySelector('.menu-toggle').addEventListener('click', () => {
+          document.querySelector('.menu').classList.toggle('active');
+          document.querySelector('.nav-btn').classList.toggle('active');
+      });
+
+
+      // --- NEW: Pricing Toggle Script ---
+      document.addEventListener('DOMContentLoaded', () => {
+        const toggleButtons = document.querySelectorAll('.toggle-btn');
+        const pricingCards = document.querySelectorAll('.pricing-card');
+
+        const updatePricingDisplay = (plan) => {
+            // Update toggle active state
+            toggleButtons.forEach(btn => btn.classList.remove('active'));
+            document.querySelector(`.toggle-btn[data-plan="${plan}"]`).classList.add('active');
+
+            // Update pricing card visibility
+            pricingCards.forEach(card => {
+                const monthlyPrice = card.querySelector('.price-monthly');
+                const annualPrice = card.querySelector('.price-annual');
+                const billingNote = card.querySelector('.annual-note-card');
+                const billingCycle = card.querySelector('.billing-cycle');
+
+                if (monthlyPrice && annualPrice) {
+                    if (plan === 'monthly') {
+                        // Show Monthly
+                        monthlyPrice.classList.remove('hidden');
+                        annualPrice.classList.add('hidden');
+                        if (billingNote) billingNote.classList.add('hidden');
+                        if (billingCycle) billingCycle.textContent = '/mo';
+                    } else { // Annual
+                        // Show Annual
+                        monthlyPrice.classList.add('hidden');
+                        annualPrice.classList.remove('hidden');
+                        if (billingNote) billingNote.classList.remove('hidden');
+                        if (billingCycle) billingCycle.textContent = ''; // Annual price is total, remove /mo
+                    }
+                }
+            });
+        };
+
+        toggleButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const plan = button.getAttribute('data-plan');
+                updatePricingDisplay(plan);
+            });
+        });
+        
+        // Initial state: Set to Monthly
+        updatePricingDisplay('monthly');
+      });
+    </script>
+    </body>
+</html>
